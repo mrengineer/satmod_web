@@ -1,4 +1,0 @@
-SATMOD Web release, 2026-12-14
-Source: mrengineer/satmod commit 34c22ff6902318374a3feff72adaf6ddd63a7a55
-Frontend build: success
-Features: DL/UL separate budget, BER/BLER, power control, sensitivity and margin.
